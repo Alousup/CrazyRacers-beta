@@ -2,7 +2,7 @@
 
 Jeu de course arcade 3D pour Windows, seul ou à deux sur le même écran.
 
-## [⬇ Télécharger la bêta](https://github.com/Alousup/CrazyRacers-beta/releases/latest/download/CrazyRacers-beta-windows.zip)
+## [⬇ Télécharger la bêta 1.1](https://github.com/Alousup/CrazyRacers-beta/releases/latest/download/CrazyRacers-beta-windows.zip)
 
 1. Télécharger le fichier zip, puis l'extraire (clic droit, « Extraire tout »).
 2. Lancer `CrazyRacers.exe`. Aucune installation, aucun compte.
@@ -14,6 +14,7 @@ Jeu de course arcade 3D pour Windows, seul ou à deux sur le même écran.
 - Courses, Loup glacé et Capture du drapeau
 - Huit tutoriels
 - Clavier ou manette, commandes personnalisables
+- Caméra à 360° : clic droit maintenu et souris, ou stick droit
 
 ## Configuration en 1080p
 
